@@ -1,0 +1,72 @@
+* {
+	margin: 0px;
+	padding: 0px;
+}
+.main-container {
+	height: 100vh;
+	width: 100vw;
+	background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6Y9YuScSxGzM2Tkp-j2JCuFJtCEhhHqq8yewtpM4-wg&s=10");
+	background-size: cover;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	border: 4px solid red;
+}
+
+.form-container {
+	background-color: lightblue;
+	height: 350px;
+	width: 450px;
+	border-radius: 10px;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	padding-top: 25px;
+	padding-bottom: 25px;
+	box-shadow: 0px 0px 15px 0px orange;
+}
+.main-heading {
+	font-family: "Roboto";
+	font-size: 32px;
+	font-weight: 800;
+	font-style: italic;
+	color: rgb(223, 43, 157);
+	margin-bottom: 10px;
+}
+
+.input-container {
+	margin-bottom: 10px;
+}
+
+label {
+	font-family: "Roboto";
+	font-size: 20px;
+}
+
+input {
+	margin-top: 5px;
+	height: 15px;
+	width: 100%;
+	border-style: solid;
+	border-color: orange;
+	padding: 5px;
+	outline: none;
+	border-radius: 5px;
+}
+
+.style-button {
+	font-family: "Roboto";
+	font-size: 20px;
+	font-weight: 400;
+	color: orange;
+	height: 35px;
+	width: 160px;
+
+	background-color: aqua;
+	border-radius: 20px;
+	border-style: solid;
+	border-style: none;
+	box-shadow: 0px 0px 6px 0px black;
+}
